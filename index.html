@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f7f9; }
+  header { background:#3498db; color:white; text-align:center; padding:40px 20px; }
+  header h1 { margin:0; font-size:2.5em; }
+  header p { font-size:1.2em; margin-top:10px; }
+  .hero-btn { background:white; color:#3498db; padding:12px 25px; border:none; border-radius:5px; cursor:pointer; font-weight:bold; margin-top:20px; }
+  .hero-btn:hover { background:#ecf0f1; }
+
+  main { max-width:1200px; margin:auto; padding:20px; }
+  h2 { text-align:center; color:#ce556f; margin:40px 0 20px; }
+
+  .cards { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+  .card { background:white; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); width:300px; text-align:center; overflow:hidden; transition: transform 0.3s; }
+  .card:hover { transform:translateY(-5px); }
+  .card img { width:100%; height:180px; object-fit:cover; }
+  .card h3 { color:#3498db; margin:10px 0; }
+  .card p { font-size:14px; padding:0 15px; margin-bottom:15px; }
+  .card a { display:inline-block; margin-bottom:15px; background:#3498db; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; transition: background 0.3s; }
+  .card a:hover { background:#2980b9; }
+
+  footer { background:#b379a1; color:white; text-align:center; padding:20px; margin-top:40px; }
+  footer a { color:white; text-decoration:underline; margin:0 5px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>My Student Blog</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="post1.html">Post 1</a>
+      <a href="post2.html">Post 2</a>
+      <a href="post3.html">Post 3</a>
+    </nav>
+     <h1>Welcome to My Blogs</h1>
+  <p>Explore Technology, Freelancing Trends & PSL Highlights! 🚀</p>
+  <button class="hero-btn" onclick="window.location='#blogs'">See Blogs</button>
+  </header>
+
+  <main id="blogs"></main>
+    <h2>Welcome</h2>
+    <h2><p>This is my simple blog project inspired by ProPakistani. Below are my latest blog posts:<br>😊You can go and enjoy my views.</p>
+</h2>
+  <h2>Featured Blogs</h2>
+  <div class="cards">
+    <!-- Tech Blog Card -->
+    <div class="card">
+      <img src="tech.jpg" alt="Tech Blog">
+      <h3>Tech & Smartphones</h3>
+      <p>Compare the latest smartphones in Pakistan with stylish visuals and specs.</p>
+      <a href="post1.html">Read More</a>
+    </div>
+
+    <!-- Freelancing Blog Card -->
+    <div class="card">
+      <img src="free.jpg" alt="Freelancing Blog">
+      <h3>Freelancing Trends</h3>
+      <p>Discover the booming freelancing opportunities for Pakistan's youth.</p>
+      <a href="post2.html">Read More</a>
+    </div>
+
+    <!-- PSL Blog Card -->
+    <div class="card">
+      <img src="ppsl.jpg" alt="PSL Blog">
+      <h3>PSL 10 Highlights</h3>
+      <p>Catch all the exciting matches, top players, and thrilling moments of PSL 10.</p>
+      <a href="post3.html">Read More</a>
+    </div>
+  </div>
+
+  </main>
+
+  <footer>
+    <p>© 2025 My Blog | Made by M.Huzaifa Khan</p>
+    <p>© 2025 My Blog Dashboard | Made by [Your Name]</p>
+  <p>Follow me: 📘 <a href="#">FB</a> | 🐦 <a href="#">Twitter</a> | 📸 <a href="#">Instagram</a></p>
+  </footer>
+</body>
+</html>
+
+
